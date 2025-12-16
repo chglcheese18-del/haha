@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>C AND E LOST & FOUND APPLICATION</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- GET STARTED -->
+<section id="getStarted">
+  <h2><span style="color: #ffffff;">Get Started</span></h2>
+  <input type="email" id="email" placeholder="Email">
+<input type="text" id="contact" placeholder="Contact Number">
+<button id="startBtn">Get Started</button>
+
+</section>
+
+<!-- HOME -->
+<section id="home" style="display:none;">
+  <h2><span style="color: #ffffff;">Home</span></h2>
+  <button id="reportLostBtn">🔴📦 Report Lost Item</button>
+<button id="reportFoundBtn">🟢📦 Report Found Item</button>
+<button id="viewItemsBtn">📋 View All Items</button>
+<button id="viewResolvedBtn">✅📜 View Resolved Items</button>
+<button id="openSettings">⚙️ Settings</button>
+</section>
+
+<!-- REPORT LOST ITEM -->
+<section id="reportLost" style="display:none;">
+  <h2><span style="color: #ffffff;">Report Lost Item</span></h2>
+
+  <input type="text" id="lostItemName" placeholder="Item Name">
+  <input type="text" id="lostLocation" placeholder="Location Lost">
+  <input type="date" id="lostDate">
+  <textarea id="lostDescription" placeholder="Description"></textarea>
+
+  <button id="submitLost">Submit</button>
+  <button id="backToHomeFromLost">Back</button>
+</section>
+
+<!-- VIEW ALL ITEMS -->
+<section id="viewItems" style="display:none;">
+  <h2><span style="color: #ffffff;">View All Items</span></h2>
+
+  <h3>Lost Items</h3>
+  <ul id="lostItemsList"></ul>
+
+  <h3>Found Items</h3>
+  <ul id="foundItemsList"></ul>
+
+  <button id="backToHomeFromView">Back</button>
+</section>
+
+<!-- REPORT FOUND ITEM -->
+<section id="reportFound" style="display:none;">
+  <h2><span style="color: #ffffff;">Report Found Item</span></h2>
+
+  <input type="text" id="foundItemName" placeholder="Item Name">
+  <input type="text" id="foundLocation" placeholder="Found At">
+  <input type="date" id="foundDate">
+  <textarea id="foundDescription" placeholder="Description"></textarea>
+
+  <button id="submitFound">Submit</button>
+  <button id="backToHomeFromFound">Back</button>
+</section>
+
+<!-- ITEM DETAIL -->
+<section id="itemDetail" style="display:none;">
+  <h2><span style="color: #ffffff;">Item Details</span></h2>
+
+  <p><strong>Item Name:</strong> <span id="detailName"></span></p>
+  <p><strong>Type:</strong> <span id="detailType"></span></p>
+  <p><strong>Location:</strong> <span id="detailLocation"></span></p>
+  <p><strong>Date:</strong> <span id="detailDate"></span></p>
+  <p><strong>Description:</strong> <span id="detailDescription"></span></p>
+
+  <button id="resolveItemBtn">Resolved</button>
+  <button id="backToViewItems">Back</button>
+</section>
+
+<!-- RESOLVED ITEMS HISTORY -->
+<section id="resolvedHistory" style="display:none;">
+  <h2><span style="color: #ffffff;">Resolved Items History</span></h2>
+
+  <ul id="resolvedItemsList"></ul>
+
+  <button id="backToViewFromResolved">Back</button>
+</section>
+
+<!-- SETTINGS -->
+<section id="settings" style="display:none;">
+  <h2><span style="color: #ffffff;">Settings</span></h2>
+
+  <button id="changeContactBtn">Change Contact Info</button>
+  <button id="appInstructionsBtn">App Instructions</button>
+  <button id="aboutDevelopersBtn">About the Developers</button>
+
+  <button id="backFromSettings">Back</button>
+</section>
+
+<!-- CHANGE CONTACT INFO -->
+<section id="changeContact" style="display:none;">
+  <h2><span style="color: #ffffff;">Change Contact Info</span></h2>
+
+  <input type="email" id="newEmail" placeholder="New Email">
+  <input type="text" id="newContact" placeholder="New Contact Number">
+
+  <button id="saveContactChanges">Save Changes</button>
+  <button id="backFromChangeContact">Back</button>
+</section>
+
+<!-- APP INSTRUCTIONS -->
+<section id="appInstructions" style="display:none;">
+  <h2><span style="color: #ffffff;">App Instructions</span></h2>
+
+  <p>1. Enter your email and contact number to get started.</p>
+  <p>2. Report a lost item or a found item using the Home screen.</p>
+  <p>3. View all reported items in the View All Items section.</p>
+  <p>4. Click an item to see its details.</p>
+  <p>5. Mark items as resolved once they are returned.</p>
+  <p>6. Use Settings to update your contact information.</p>
+
+  <button id="backFromInstructions">Back</button>
+</section>
+
+<!-- ABOUT THE DEVELOPERS -->
+<section id="aboutDevelopers" style="display:none;">
+  <h2><span style="color: #ffffff;">About the Developers</span></h2>
+
+  <p><strong>App Name:</strong> Lost & Found System</p>
+  <p><strong>Subject:</strong> CC103</p>
+  <p><strong>Course:</strong> BS Information Technology</p>
+  <p><strong>Developed by:</strong> BSIT Students</p>
+  <p><strong>Purpose:</strong> A simple system to report and manage lost and found items.</p>
+
+  <button id="backFromAbout">Back</button>
+</section>
+
+
+  <script src="script.js"></script>
+</body>
+</html>

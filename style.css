@@ -1,0 +1,84 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Roboto, Arial, sans-serif;
+}
+
+body {
+  background-color: #F5F7FA;
+  color: #000000;
+  padding: 10px;
+}
+
+/* PHONE-LIKE APP CARD */
+section {
+  background: #515761;
+  max-width: 420px;
+  width: 95%;
+  margin: 20px auto;
+  padding: 20px;
+  border-radius: 16px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+}
+
+h2 {
+  text-align: center;
+  color: #2C2C2C;
+  margin-bottom: 15px;
+}
+
+/* INPUTS */
+input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 12px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  font-size: 15px;
+}
+
+/* BUTTONS */
+button {
+  width: 100%;
+  padding: 14px;
+  margin-top: 10px;
+  border: none;
+  border-radius: 12px;
+  background-color: #4DA6FF;
+  color: #2C2C2C;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.3s;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+button:hover {
+  background-color: #1E90FF;
+}
+
+/* RESOLVE BUTTON */
+button.resolve {
+  background-color: #2ECC71;
+}
+
+button.resolve:hover {
+  background-color: #27AE60;
+}
+
+/* LISTS */
+ul {
+  list-style: none;
+}
+
+li {
+  background: #F5F7FA;
+  padding: 12px;
+  margin-bottom: 10px;
+  border-radius: 10px;
+}
